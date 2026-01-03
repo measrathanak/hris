@@ -1,0 +1,15 @@
+[90m= [39m[34;4mApp\Models\User[39;24m {#6088
+    [34mname[39m: "[32mAdmin[39m",
+    [34memail[39m: "[32madmin@example.com[39m",
+    #[33mpassword[39m: "[32m$2y$12$xErTCpzaudu7wll0vuLyseJ0QDQ.Zti0h/R/po4sX753x1QLjVbJe[39m",
+    [34mupdated_at[39m: [34;4mIlluminate\Support\Carbon @1767326333[39;24m {#6081
+      [34mdate[39m: [36m2026-01-02 03:58:53.119 UTC (+00:00)[39m,
+    },
+    [34mcreated_at[39m: [34;4mIlluminate\Support\Carbon @1767326333[39;24m {#6079
+      [34mdate[39m: [36m2026-01-02 03:58:53.119 UTC (+00:00)[39m,
+    },
+    [34mid[39m: [34;4mMongoDB\BSON\ObjectId[39;24m {#6080
+      +"[1moid[22m": "[32m6957427d015192c6550c0522[39m",
+    },
+  }
+
